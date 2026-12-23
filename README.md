@@ -1,43 +1,35 @@
-# Mustafa Saeed
+# Hi, I'm Mustafa Saeed
 
-**Python Developer | Aspiring AI/ML Engineer**
+I build machine learning projects from the first data check to a working app, and I test them honestly. Computer Science student in Pakistan, working towards a role as an AI/ML engineer.
 
-I'm a Computer Science student building a foundation in Python, backend development, and applied machine learning. My goal is to turn data and AI models into useful applications with clear documentation and reproducible workflows.
+[LinkedIn](https://www.linkedin.com/in/mustafa-saeed-277a2837a/) · [All projects](https://github.com/Mustafasaeed850?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/mustafa-saeed-277a2837a/) · [Repositories](https://github.com/Mustafasaeed850?tab=repositories)
+## Projects
 
-## Current Focus
+| Project | What it does | Tested result |
+|---|---|---|
+| **[Crop Doctor](https://github.com/Mustafasaeed850/crop-doctor)**<br>PyTorch, FastAPI, React, MongoDB, Airflow, MLflow, Docker | Finds cotton leaf problems from a photo, says "not sure" when it should, and learns from reviewed mistakes | 84% balanced accuracy on photos it had not seen. A careless split would have shown 98% |
+| **[Income Tax Assistant](https://github.com/Mustafasaeed850/income-tax-assistant)**<br>LangGraph, RAG, OpenAI API, Streamlit | Answers salary tax questions in English, Urdu and Roman Urdu from official documents, and checks salary slips | 13 of 14 new questions right, plain RAG 8 of 14 |
+| **[MedQuAD Assistant](https://github.com/Mustafasaeed850/medquad-nlp-project)**<br>Gensim, Top2Vec, Unsloth, Qwen2.5 | Searches 15,505 medical documents and answers with a small language model I fine-tuned | ROUGE-L from 0.187 to 0.235 after fine-tuning |
+| **[Online Shop Pipeline](https://github.com/Mustafasaeed850/online-shop-etl)**<br>Spark, Databricks, Delta Lake, PostgreSQL, MLflow | Brings 200,000 orders from three sources into a star schema and predicts which customers go quiet | Finds 68 of 83 quiet customers, but with many false alarms |
 
-- **Python engineering:** strengthen object-oriented programming, problem solving, automation, and reusable code.
-- **Backend development:** build a foundation in Flask, REST APIs, SQL, and data handling.
-- **Applied AI/ML:** progress through data analysis, model training, and evaluation, with an interest in NLP and LLM applications.
-- **MLOps:** learn how to package, deploy, and maintain reproducible machine learning projects.
+Each project page also says what does not work yet.
 
-## Technical Toolkit
+## Languages and tools
 
-| Area | Technologies |
-| --- | --- |
-| Language | Python |
-| Backend and data | Flask, REST APIs, SQL, SQLite |
-| Development tools | Git, GitHub |
-| Learning roadmap | NumPy, pandas, scikit-learn, TensorFlow, Docker |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## Repository Highlights
+## Contact
 
-| Repository | Focus | Status |
-| --- | --- | --- |
-| [python-learning-journey](https://github.com/Mustafasaeed850/python-learning-journey) | Python and backend foundations on the path to AI/ML | Repository setup and learning roadmap; exercises to follow |
-| [git-journey](https://github.com/Mustafasaeed850/git-journey) | Git fundamentals, commits, and branches | Practice archive |
-
-## What I'm Building Toward
-
-- Data analysis and machine learning projects with documented evaluation.
-- NLP and LLM applications for practical tasks.
-- AI services that connect models to usable applications.
-- Deployment workflows with reproducible environments and clear setup instructions.
-
-## Opportunities & Collaboration
-
-Open to Python development internships, AI/ML learning opportunities, and collaboration on practical projects.
-
-Connect with me on [LinkedIn](https://www.linkedin.com/in/mustafa-saeed-277a2837a/).
+I am looking for AI/ML and Python internships and junior roles. Write to me on [LinkedIn](https://www.linkedin.com/in/mustafa-saeed-277a2837a/).
